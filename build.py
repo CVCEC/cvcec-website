@@ -33,6 +33,10 @@ SITE = "https://www.cvcec.org"
 PREVIEW = os.environ.get("PREVIEW") == "1"
 REMOTE_IMAGES = os.environ.get("REMOTE_IMAGES") == "1"
 SITE_BASE = os.environ.get("SITE_BASE", "/")  # only used by 404.html
+GA_ID = "G-ZH1TWYQ97G"  # Google Analytics 4 (CVCEC property)
+GA_TAG = (f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>\n'
+          f"<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}"
+          f"gtag('js',new Date());gtag('config','{GA_ID}');</script>\n")
 JW = "https://primary.jwwb.nl/public/l/o/m/temp-vrecvbisaxoqyllchcds/"
 JW_PEXELS = "https://primary.jwwb.nl/pexels/"
 DEFAULT_OG = "@/cvcec-youth-heritage-program-3-high.jpg"
@@ -369,7 +373,7 @@ def layout(url_path, title, description, body, og_image=None, og_type="website",
     page = f"""<!DOCTYPE html>
 <html lang="en-CA">
 <head>
-<meta charset="utf-8">
+{GA_TAG}<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(description)}">
