@@ -10,7 +10,7 @@
 - **Toronto CHƯA có lớp tiếng Việt nào** (chỉ vận động chính sách + Viet Youth Readiness Hub, ra mắt 4/2026). Lớp North York Central Library: **dự kiến Chủ Nhật hằng tuần, bắt đầu tháng 1/2027, chưa chốt ngày**. Không viết "từ tháng 12/2026", không viết số học viên khoá đầu. Chủ nhật vì thứ Bảy Henry học piano.
 - Tin báo chí: 25 bài + 7 video (khớp trang News). Phỏng vấn CBC có thật nhưng **chưa phát sóng** – chỉ đưa lên web khi CBC gửi link.
 - Workshop Hà Nội 6/12/2026: **miễn phí**, đã kết thúc; không đăng số tài khoản cá nhân.
-- Chưa xác nhận (không đưa lên web): "University of Oxford" của chị Nga (đang ở trang vietyouth-readiness-safety); CLB cho người học nước ngoài "12/2026".
+- CLB cho người học nước ngoài: dự kiến 2027, chưa có ngày. Giới thiệu chị Nga "University of Oxford" (trang safety) đã được Chủ tịch xác nhận đúng.
 - Henry (con trai) và Anna (cháu gái) của Chủ tịch được gia đình cho phép công khai. Trẻ khác: cần đồng ý bằng văn bản.
 - vietclass-app: TẠM DỪNG từ 29/11/2026.
 
