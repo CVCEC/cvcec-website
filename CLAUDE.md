@@ -1,0 +1,21 @@
+# CLAUDE.md – CVCEC: sự thật chung và quy tắc phối hợp (cập nhật 17/12/2026)
+
+Đọc trước khi sửa. Trả lời và viết commit bằng tiếng Việt; tài liệu chính thức bằng tiếng Anh. Mọi con số/chức danh dưới đây do Chủ tịch (Phan Thị Quỳnh Trang) xác nhận hoặc lấy từ By-law v5; muốn đổi → hỏi Chủ tịch rồi sửa file này ở MỌI repo có bản sao.
+
+## Sự thật chung (một nguồn)
+- CVCEC = Canada Vietnam Cultural & Educational Council, tổ chức phi lợi nhuận liên bang (CNCA, số 1657486-6), Toronto. **KHÔNG phải tổ chức từ thiện đăng ký**: không biên lai thuế, không dùng chữ "charitable"/"tax receipt". Được nhận quyên góp để vận hành (Chủ tịch quyết 17/12/2026); tài trợ doanh nghiệp bằng hợp đồng riêng.
+- Giám đốc (theo By-law v5 / sổ đăng ký): Phan Thị Quỳnh Trang (President, Secretary); Nguyễn Thị Thúy Nga (Director, Global Engagement); Ngô Thu Hà, **EdD** – Tiến sĩ Giáo dục (Independent Director); Phạm Thanh Huyền (Director, Academic Programs). Không dùng "Chief … Officer", không ghi PhD cho chị Hà.
+- Trường Tiếng Việt Của Em: **436 bài, 11 góc** (số "70 bài" là cũ/sai).
+- PEI Branch: **31 em** (5–14 tuổi) trên web chính; "30 học sinh" ở trang safety = học sinh PEI.
+- **Toronto CHƯA có lớp tiếng Việt nào** (chỉ vận động chính sách + Viet Youth Readiness Hub, ra mắt 4/2026). Lớp North York Central Library: **dự kiến Chủ Nhật hằng tuần, bắt đầu tháng 1/2027, chưa chốt ngày**. Không viết "từ tháng 12/2026", không viết số học viên khoá đầu. Chủ nhật vì thứ Bảy Henry học piano.
+- Tin báo chí: 25 bài + 7 video (khớp trang News). Phỏng vấn CBC có thật nhưng **chưa phát sóng** – chỉ đưa lên web khi CBC gửi link.
+- Workshop Hà Nội 6/12/2026: **miễn phí**, đã kết thúc; không đăng số tài khoản cá nhân.
+- Chưa xác nhận (không đưa lên web): "University of Oxford" của chị Nga (đang ở trang vietyouth-readiness-safety); CLB cho người học nước ngoài "12/2026".
+- Henry (con trai) và Anna (cháu gái) của Chủ tịch được gia đình cho phép công khai. Trẻ khác: cần đồng ý bằng văn bản.
+- vietclass-app: TẠM DỪNG từ 29/11/2026.
+
+## Quy tắc phối hợp
+1. `git pull` và xem `git log -5` trước khi sửa; một phiên một repo tại một thời điểm; không force-push.
+2. Web chính (cvcec-website): sửa `src/` + `src/i18n/vi/` cùng lúc, chạy `python3 build.py` (KHÔNG `PREVIEW=1`), kiểm tra `docs/robots.txt` là `Allow: /` và `docs/CNAME` còn, rồi commit `docs/`. Không sửa trực tiếp `docs/`.
+3. Không gửi/nộp gì ra ngoài (thư, đơn, báo chí, cơ quan nhà nước) khi chưa có Chủ tịch đồng ý rõ ràng cho việc đó. Chi tiêu > $500 cần Chủ tịch + Thủ quỹ. Không ghi bịa số liệu; chỗ thiếu ghi "[Cần xác nhận: …]".
+4. Sau mỗi thay đổi: thêm một dòng vào nhật ký (So_nho_viec.md / bảng "Nhật ký" của tài liệu tổng quan).
