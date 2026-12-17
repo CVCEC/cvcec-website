@@ -613,6 +613,8 @@ def main():
     OUT.mkdir(exist_ok=True)
     shutil.copytree(SRC / "assets", OUT / "assets", dirs_exist_ok=True)
     (OUT / ".nojekyll").write_text("")
+    if not PREVIEW:
+        (OUT / "CNAME").write_text("www.cvcec.org")  # giữ tên miền GitHub Pages
 
     global LANG
     posts = load_posts()
