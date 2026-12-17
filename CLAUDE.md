@@ -8,6 +8,7 @@
 - Trường Tiếng Việt Của Em: **436 bài, 11 góc** (số "70 bài" là cũ/sai).
 - PEI Branch: **31 em** (5–14 tuổi) trên web chính; "30 học sinh" ở trang safety = học sinh PEI.
 - **Toronto CHƯA có lớp tiếng Việt nào** (chỉ vận động chính sách + Viet Youth Readiness Hub, ra mắt 4/2026). Lớp North York Central Library: **dự kiến Chủ Nhật hằng tuần, bắt đầu tháng 1/2027, chưa chốt ngày**. Không viết "từ tháng 12/2026", không viết số học viên khoá đầu. Chủ nhật vì thứ Bảy Henry học piano.
+- Leading Urban Change 2026 (U of T): **1 trong 15 dự án** (16 người tham gia, vì một dự án có hai người cùng đứng tên). Không ghi "1 trong 16" (Chủ tịch xác nhận 17/12/2026).
 - Tin báo chí: 25 bài + 7 video (khớp trang News). Phỏng vấn CBC có thật nhưng **chưa phát sóng** – chỉ đưa lên web khi CBC gửi link.
 - Workshop Hà Nội 6/12/2026: **miễn phí**, đã kết thúc; không đăng số tài khoản cá nhân.
 - CLB cho người học nước ngoài: dự kiến 2027, chưa có ngày. Giới thiệu chị Nga "University of Oxford" (trang safety) đã được Chủ tịch xác nhận đúng.
