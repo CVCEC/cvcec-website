@@ -46,7 +46,7 @@ ADS_CLICKS = ("(function(){var L='AW-18642049299/6dHICIi0qM8dEJOynLlF',R='AW-186
               "document.addEventListener('submit',function(e){var f=e.target;if(f&&f.classList&&f.classList.contains('contact-form'))s(L);},true);})();")
 GA_TAG = (f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>\n'
           f"<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}"
-          f"gtag('js',new Date());gtag('config','{GA_ID}');gtag('config','{ADS_ID}');</script>\n"
+          f"gtag('js',new Date());gtag('config','{GA_ID}');gtag('config','{ADS_ID}',{{allow_ad_personalization_signals:false}});</script>\n"
           f"<script>{ADS_CLICKS}</script>\n")
 JW = "https://primary.jwwb.nl/public/l/o/m/temp-vrecvbisaxoqyllchcds/"
 JW_PEXELS = "https://primary.jwwb.nl/pexels/"
