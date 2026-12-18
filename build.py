@@ -34,9 +34,20 @@ PREVIEW = os.environ.get("PREVIEW") == "1"
 REMOTE_IMAGES = os.environ.get("REMOTE_IMAGES") == "1"
 SITE_BASE = os.environ.get("SITE_BASE", "/")  # only used by 404.html
 GA_ID = "G-ZH1TWYQ97G"  # Google Analytics 4 (CVCEC property)
+ADS_ID = "AW-18642049299"  # Google Ads (Ad Grants) – CVCEC
+# Lượt chuyển đổi Google Ads: "Liên hệ CVCEC" (email, WhatsApp, điện thoại, phiếu liên hệ)
+# và "Đăng ký / Bắt đầu học" (bấm sang Trường Tiếng Việt Của Em, Du học Canada, Google Forms).
+ADS_CLICKS = ("(function(){var L='AW-18642049299/6dHICIi0qM8dEJOynLlF',R='AW-18642049299/2jRPCIu0qM8dEJOynLlF';"
+              "function s(t){if(typeof gtag=='function')gtag('event','conversion',{send_to:t});}"
+              "document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(!a)return;"
+              "var h=a.getAttribute('href')||'';"
+              "if(/^(mailto:|tel:)|wa\\.me|whatsapp\\.com|zalo\\.me/i.test(h))s(L);"
+              "else if(/vietclass\\.cvcec\\.org|duhoccanada\\.cvcec\\.org|forms\\.gle|docs\\.google\\.com\\/forms/i.test(h))s(R);},true);"
+              "document.addEventListener('submit',function(e){var f=e.target;if(f&&f.classList&&f.classList.contains('contact-form'))s(L);},true);})();")
 GA_TAG = (f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>\n'
           f"<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}"
-          f"gtag('js',new Date());gtag('config','{GA_ID}');</script>\n")
+          f"gtag('js',new Date());gtag('config','{GA_ID}');gtag('config','{ADS_ID}');</script>\n"
+          f"<script>{ADS_CLICKS}</script>\n")
 JW = "https://primary.jwwb.nl/public/l/o/m/temp-vrecvbisaxoqyllchcds/"
 JW_PEXELS = "https://primary.jwwb.nl/pexels/"
 DEFAULT_OG = "@/cvcec-youth-heritage-program-3-high.jpg"
