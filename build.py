@@ -409,7 +409,7 @@ def layout(url_path, title, description, body, og_image=None, og_type="website",
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
 <div class="topbar"><div class="wrap topbar-inner">
-  <span><span class="flags" aria-hidden="true"><i class="flag-ca"></i><i class="flag-vn"></i></span>Canadian federal not-for-profit · Free programs for families</span>
+  <span>Canadian federal not-for-profit · Free programs for families</span>
   <span class="topbar-right">Toronto, Ontario · <a href="mailto:contact@cvcec.org">contact@cvcec.org</a></span>
 </div></div>
 <header class="site-header">
