@@ -9,7 +9,7 @@
 - PEI Branch: **31 em** (5–14 tuổi) ở mọi trang (24 học trực tiếp, 7 trực tuyến); cô giáo ở Manitoba dạy trực tuyến cho nhóm học sinh PEI, không ghi "30 học sinh tại Manitoba" (Chủ tịch 25/12/2026).
 - **Toronto CHƯA có lớp tiếng Việt nào** (chỉ vận động chính sách + Viet Youth Readiness Hub, ra mắt 4/2026). Lớp North York Central Library: **thứ Bảy hằng tuần, 2 giờ chiều**, đúng như đơn CRRF (Chủ tịch quyết 25/12/2026). Website chưa công bố ngày bắt đầu; không viết số học viên khoá đầu.
 - Leading Urban Change 2026 (U of T): ghi **1 trong 16 dự án**, theo trang của School of Cities và đơn CRRF (Chủ tịch quyết 25/12/2026, thay quyết định 17/12).
-- Tin báo chí (Chủ tịch yêu cầu cập nhật 23/12/2026): 57 bài + 9 video, tính từ 5/2025; riêng 2026: 54 bài (28/12/2026 thêm bản Việt Nam News của bài “learning tradition”) (khớp trang News; gồm cả bản đăng lại ở các báo khác nhau). CBC News đã đăng bài về lớp PEI 20/12/2026, đã đưa lên web.
+- Tin báo chí (Chủ tịch yêu cầu cập nhật 23/12/2026): 57 bài + 10 video, tính từ 5/2025 (28/12/2026 thêm podcast VTC News “Vietnamese EP2”, ngày ghi tạm 12/2026); riêng 2026: 54 bài (28/12/2026 thêm bản Việt Nam News của bài “learning tradition”) (khớp trang News; gồm cả bản đăng lại ở các báo khác nhau). CBC News đã đăng bài về lớp PEI 20/12/2026, đã đưa lên web.
 - Workshop Hà Nội 6/12/2026: **miễn phí**, đã kết thúc; không đăng số tài khoản cá nhân.
 - CLB cho người học nước ngoài: dự kiến 2027, chưa có ngày. Giới thiệu chị Nga "University of Oxford" (trang safety) đã được Chủ tịch xác nhận đúng.
 - Henry (con trai) và Anna (cháu gái) của Chủ tịch được gia đình cho phép công khai. Trẻ khác: cần đồng ý bằng văn bản.
